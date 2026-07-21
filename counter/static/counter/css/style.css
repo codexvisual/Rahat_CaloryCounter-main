@@ -1,0 +1,69 @@
+:root {
+    --brand-dark: #14213d;
+    --brand-accent: #fca311;
+}
+
+body {
+    background-color: #f4f6f9;
+    min-height: 100vh;
+}
+
+.app-navbar {
+    background: linear-gradient(90deg, var(--brand-dark), #1f2f57);
+}
+
+.hero {
+    background: linear-gradient(135deg, var(--brand-dark), #2a3f6f);
+    color: #fff;
+}
+
+.feature-card {
+    border-radius: 1rem;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.08) !important;
+}
+
+.auth-card {
+    border-radius: 1rem;
+}
+
+.stat-card {
+    border-radius: 1rem;
+    border-left: 4px solid var(--brand-accent) !important;
+}
+
+.progress-bar {
+    transition: width 0.4s ease;
+}
+
+.toggle-password {
+    cursor: pointer;
+}
+
+#entriesTable tr {
+    transition: background-color 0.3s ease;
+}
+
+#entriesTable tr.entry-new {
+    background-color: #fff3cd;
+}
+
+.wave {
+    display: inline-block;
+    animation: wave-animation 1.8s infinite;
+    transform-origin: 70% 70%;
+}
+
+@keyframes wave-animation {
+    0% { transform: rotate(0deg); }
+    15% { transform: rotate(14deg); }
+    30% { transform: rotate(-8deg); }
+    45% { transform: rotate(14deg); }
+    60% { transform: rotate(-4deg); }
+    75% { transform: rotate(10deg); }
+    100% { transform: rotate(0deg); }
+}
